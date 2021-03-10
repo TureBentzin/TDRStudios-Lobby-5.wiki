@@ -5,3 +5,5 @@
 * Never push into master/development branches
 * Use the TDR´s Case: Operators low / Objects up 
 * Avoid HardCode
+* Nobody is allowed to merge his own Pull request into development20 without approval from another developer.
+> So write reviews to the requests and approve if you think everything seems fine.
